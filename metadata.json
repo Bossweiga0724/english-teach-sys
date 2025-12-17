@@ -1,0 +1,7 @@
+{
+  "name": "Copy of LinguaFlow AI",
+  "description": "An interactive English learning platform with SVG animations, AI tutoring, and comprehensive progress tracking.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
